@@ -1,0 +1,248 @@
+/* Bloomberg-Style CSS Framework for Trading Terminal UI */
+/* Professional Trading Terminal Look - No Science Fiction, No Excessive Lines */
+
+:root {
+  /* Colors */
+  --color-bg-primary: #000000;
+  --color-bg-secondary: #161616;
+  --color-bg-tertiary: #262626;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #a8a8a8;
+  --color-text-tertiary: #737373;
+  --color-primary: #0f62fe;
+  --color-primary-hover: #0050e6;
+  --color-primary-active: #0043cc;
+  --color-success: #198038;
+  --color-warning: #f1c21b;
+  --color-danger: #da1e28;
+  --color-info: #0f62fe;
+
+  /* Typography */
+  --font-family-primary: 'Bloomberg Terminal', 'SF Mono', monospace;
+  --font-family-secondary: 'Inter', system-ui, sans-serif;
+  --font-size-xs: 10px;
+  --font-size-sm: 11px;
+  --font-size-base: 12px;
+  --font-size-md: 13px;
+  --font-size-lg: 14px;
+  --font-size-xl: 16px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 600;
+
+  /* Spacing */
+  --spacing-xs: 2px;
+  --spacing-sm: 4px;
+  --spacing-md: 8px;
+  --spacing-lg: 12px;
+  --spacing-xl: 16px;
+  --spacing-2xl: 24px;
+  --spacing-3xl: 32px;
+
+  /* Borders */
+  --border-radius-sm: 2px;
+  --border-radius-md: 4px;
+  --border-radius-lg: 6px;
+  --border-width: 1px;
+  --border-color: #333333;
+
+  /* Effects */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 2px 4px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 4px 8px rgba(0, 0, 0, 0.5);
+  --transition-fast: 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-medium: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Base Styles */
+body {
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+/* Bloomberg-Style Button Base */
+.bloomberg-button {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-primary);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  padding: var(--spacing-md) var(--spacing-xl);
+  border-radius: var(--border-radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: none;
+}
+
+.bloomberg-button:hover {
+  background: var(--color-primary);
+  color: var(--color-bg-primary);
+  transform: translateY(-1px);
+}
+
+.bloomberg-button:active {
+  transform: translateY(0);
+}
+
+.bloomberg-button--primary {
+  background: var(--color-primary);
+  color: var(--color-bg-primary);
+}
+
+.bloomberg-button--secondary {
+  background: var(--color-bg-secondary);
+  color: var(--color-primary);
+}
+
+.bloomberg-button--small {
+  font-size: var(--font-size-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+}
+
+.bloomberg-button--medium {
+  font-size: var(--font-size-base);
+  padding: var(--spacing-md) var(--spacing-xl);
+}
+
+.bloomberg-button--large {
+  font-size: var(--font-size-lg);
+  padding: var(--spacing-lg) var(--spacing-2xl);
+}
+
+/* Bloomberg-Style Input Base */
+.bloomberg-input {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--border-color);
+  color: var(--color-text-primary);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius-sm);
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.bloomberg-input:focus {
+  border-color: var(--color-primary);
+}
+
+/* Bloomberg-Style Table Base */
+.bloomberg-table {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--border-color);
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bloomberg-table th,
+.bloomberg-table td {
+  padding: var(--spacing-sm) var(--spacing-md);
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.bloomberg-table th {
+  background: var(--color-bg-secondary);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bloomberg-table tr:hover {
+  background: var(--color-bg-secondary);
+}
+
+/* Bloomberg-Style Card Base */
+.bloomberg-card {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+  padding: var(--spacing-lg);
+}
+
+/* Utility Classes */
+.text-success {
+  color: var(--color-success);
+}
+
+.text-danger {
+  color: var(--color-danger);
+}
+
+.text-warning {
+  color: var(--color-warning);
+}
+
+.text-muted {
+  color: var(--color-text-secondary);
+}
+
+/* Component Preview Page Styles */
+.component-preview-page {
+  background: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  padding: var(--spacing-2xl);
+  font-family: var(--font-family-primary);
+}
+
+.component-preview-page h1 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  margin-bottom: var(--spacing-2xl);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.component-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.component-card {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+  padding: var(--spacing-lg);
+}
+
+.component-card__number {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+.component-card__name {
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  margin-bottom: var(--spacing-md);
+}
+
+.component-card__preview {
+  background: var(--color-bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-sm);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+}
+
+.component-card__status {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.component-card__version {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-tertiary);
+}

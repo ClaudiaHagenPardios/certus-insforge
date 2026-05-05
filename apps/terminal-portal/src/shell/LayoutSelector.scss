@@ -1,0 +1,62 @@
+.layout-selector {
+  position: relative;
+
+  &__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 24px;
+    background: transparent;
+    border: 1px solid #333333;
+    cursor: pointer;
+    padding: 3px;
+
+    &:hover { border-color: #4a9eff; }
+  }
+
+  &__dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: #111111;
+    border: 1px solid #333333;
+    padding: 6px;
+    z-index: 1000;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+  }
+
+  &__option {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 4px;
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    color: #808080;
+    font-size: 8px;
+    font-weight: 600;
+    font-family: var(--term-font-mono);
+
+    &:hover { color: #e0e0e0; }
+    &--active { border-color: #4a9eff; color: #4a9eff; }
+  }
+
+  &__label { font-size: 8px; }
+}
+
+.layout-icon {
+  width: 18px;
+  height: 18px;
+  gap: 1px;
+
+  &__cell { background: #555555; }
+  &--active &__cell { background: #4a9eff; }
+}

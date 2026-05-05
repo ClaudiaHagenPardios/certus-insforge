@@ -1,0 +1,100 @@
+.widget-logo {
+  font-size: 12px; font-weight: 700; letter-spacing: 0.12em;
+  color: #e0e0e0; cursor: pointer; flex-shrink: 0; padding: 0 8px;
+  background: #0f62fe; align-self: stretch; display: flex; align-items: center;
+}
+.widget-desks {
+  display: flex; gap: 1px; flex-shrink: 0;
+  &__btn {
+    padding: 2px 7px; background: transparent; border: none;
+    color: #888; font-family: inherit; font-size: 11px; font-weight: 600; cursor: pointer;
+    &:hover { color: #c0c0c0; background: #1e1e1e; }
+    &--active { color: #c0c0c0; background: #1e1e1e; }
+  }
+}
+.widget-fkeys {
+  display: flex; gap: 2px; flex-shrink: 0;
+  &__btn {
+    padding: 2px 7px; background: #1a1a1a; border: 1px solid #2a2a2a;
+    color: #5a9fd4; font-family: inherit; font-size: 11px; font-weight: 600; cursor: pointer;
+    &:hover { color: #c0c0c0; border-color: #5a9fd4; }
+  }
+}
+.widget-kpis {
+  display: flex; gap: 6px; flex-shrink: 0; align-items: center;
+  &__chip { font-size: 10px; }
+}
+.widget-connection {
+  display: flex; align-items: center; gap: 4px; flex-shrink: 0; font-size: 10px;
+  &__label { color: #888; }
+}
+.widget-notifications {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  background: transparent; border: none; color: #888; cursor: pointer; padding: 2px 6px; font-family: inherit;
+  &:hover { color: #e0e0e0; }
+  &__badge {
+    position: absolute; top: -2px; right: 0;
+    background: #ff4444; color: #fff; font-size: 8px; font-weight: 700;
+    padding: 0 4px; border-radius: 8px; min-width: 12px; text-align: center; line-height: 14px;
+  }
+}
+.widget-user {
+  background: transparent; border: none; cursor: pointer; padding: 0 6px; font-family: inherit;
+  &__label { font-size: 10px; color: #888; }
+  &:hover .widget-user__label { color: #e0e0e0; }
+}
+.widget-clock { font-size: 10px; color: #888; flex-shrink: 0; padding: 0 8px; }
+.widget-separator { width: 1px; height: 14px; background: #2a2a2a; flex-shrink: 0; }
+.widget-spacer { flex: 1; }
+
+// Context Bar Widgets
+.widget-ctx-label {
+  display: flex; align-items: center; gap: 4px;
+  &__prefix { color: #aaa; }
+  &__value { color: #e0e0e0; }
+}
+.widget-ctx-badge {
+  &__pill { background: #333; padding: 1px 6px; font-size: 9px; border-radius: 2px; }
+}
+.widget-ctx-scores {
+  display: flex; gap: 8px;
+  &__item { display: flex; gap: 2px; }
+  &__label { color: #ccc; }
+}
+.widget-ctx-heat { font-weight: bold; }
+.widget-ctx-count { color: #aaa; }
+
+// Function Bar Widgets
+.widget-entity-nav {
+  display: flex; gap: 2px;
+  &__btn {
+    background: none; border: none; color: #2a1500; font-size: 14px;
+    cursor: pointer; padding: 0 6px; font-family: inherit; line-height: 1;
+    &:hover { color: #000; }
+  }
+}
+.widget-entity-badge {
+  display: flex; align-items: center; gap: 6px;
+  &__ticker {
+    padding: 2px 10px; background: rgba(0,0,0,0.25); border-radius: 2px;
+    color: #fff; font-size: 12px; letter-spacing: 0.5px;
+  }
+  &__id { color: #2a1500; }
+  &__name { color: #000; }
+}
+.widget-actions {
+  display: flex; align-items: center; gap: 12px;
+  &__sep { color: #2a1500; margin: 0 4px; }
+  &__item { font-size: 10px; cursor: pointer; &:hover { text-decoration: underline; } }
+}
+.widget-filters {
+  display: flex; align-items: center; gap: 8px;
+  &__label { color: #ccc; }
+  &__value {
+    background: #333; border: 1px solid #555; color: #fff; font-size: 9px;
+    padding: 1px 6px; border-radius: 2px; cursor: pointer;
+    &:hover { border-color: #888; }
+    &--danger { color: #ff4444; }
+  }
+}
+.widget-fn-name { font-weight: bold; font-size: 13px; color: #fff; letter-spacing: 1px; }

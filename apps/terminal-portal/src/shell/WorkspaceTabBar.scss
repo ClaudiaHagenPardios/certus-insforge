@@ -1,0 +1,200 @@
+.workspace-tab-bar {
+  display: flex;
+  align-items: stretch;
+  height: 28px;
+  min-height: 28px;
+  background: #0e0e0e;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 0;
+  user-select: none;
+  &::-webkit-scrollbar { height: 0; }
+
+  &__utils {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin-left: auto;
+    flex-shrink: 0;
+    padding: 0 4px;
+  }
+
+  &__stat {
+    font-size: 11px;
+    font-weight: 600;
+    color: #888888;
+    padding: 0 4px;
+
+    &--crit { color: #cc3333; }
+    &--high { color: #cc9900; }
+  }
+
+  &__divider {
+    width: 1px;
+    height: 14px;
+    background: #2a2a2a;
+    flex-shrink: 0;
+  }
+
+  &__util {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 100%;
+    padding: 0 8px;
+    background: transparent;
+    border: none;
+    color: #888888;
+    font-family: inherit;
+    font-size: 11px;
+    cursor: pointer;
+    position: relative;
+
+    &:hover { color: #e0e0e0; }
+
+    &-label {
+      font-weight: 600;
+      &--ok { color: #33aa55; }
+    }
+
+    &-badge {
+      position: absolute;
+      top: 3px;
+      right: 3px;
+      font-size: 8px;
+      font-weight: 700;
+      background: #cc3333;
+      color: #fff;
+      border-radius: 50%;
+      width: 12px;
+      height: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    &--bell { padding-right: 14px; }
+  }
+
+  &__clock {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    height: 100%;
+    padding: 0 8px;
+    background: transparent;
+    border: none;
+    border-left: 1px solid #1a1a1a;
+    color: #aaaaaa;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover { color: #e0e0e0; }
+
+    &-time { letter-spacing: 0.03em; }
+    &-tz { color: #666666; font-size: 10px; font-weight: 500; }
+  }
+
+  &__new {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 100%;
+    background: transparent;
+    border: none;
+    color: #444444;
+    font-size: 15px;
+    cursor: pointer;
+    flex-shrink: 0;
+    &:hover { color: #c0c0c0; }
+  }
+
+  &__backdrop { position: fixed; inset: 0; z-index: 999; }
+
+  &__context-menu {
+    position: fixed;
+    z-index: 1000;
+    background: #161616;
+    border: 1px solid #333333;
+    padding: 2px 0;
+    min-width: 140px;
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 6px 12px;
+      background: transparent;
+      border: none;
+      color: #c0c0c0;
+      font-family: inherit;
+      font-size: 12px;
+      text-align: left;
+      cursor: pointer;
+      &:hover { background: #1a1a1a; }
+    }
+  }
+}
+
+.workspace-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 100%;
+  padding: 0 14px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #888888;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  max-width: 180px;
+  flex-shrink: 0;
+
+  &--active {
+    color: #e0e0e0;
+  }
+
+  &--pinned {
+    width: 36px;
+    min-width: 36px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  &:hover:not(&--active) { color: #cccccc; }
+
+  &__name { overflow: hidden; text-overflow: ellipsis; }
+
+  &__rename-input {
+    width: 80px;
+    background: #000000;
+    border: 1px solid #5a9fd4;
+    color: #e0e0e0;
+    font-family: inherit;
+    font-size: 12px;
+    padding: 1px 3px;
+    outline: none;
+  }
+
+  &__badge {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 0 3px;
+    &--critical { background: #cc3333; color: #fff; }
+    &--high { color: #cc9900; }
+  }
+
+  &__close {
+    width: 16px; height: 16px;
+    background: transparent; border: none;
+    color: #666666; font-size: 12px; cursor: pointer; padding: 0;
+    opacity: 0;
+    .workspace-tab:hover & { opacity: 1; }
+    &:hover { color: #cc3333; }
+  }
+}

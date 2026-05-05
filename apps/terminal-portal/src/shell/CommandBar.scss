@@ -1,0 +1,66 @@
+.command-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 300px;
+  height: 22px;
+  background: #0a0a0a;
+  border: 1px solid #2a2a2a;
+  padding: 0 8px;
+
+  &:focus-within { border-color: #5a9fd4; }
+
+  &__prefix {
+    color: #777777;
+    font-size: 11px;
+    font-weight: 600;
+    margin-right: 6px;
+    user-select: none;
+  }
+
+  &__input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #e0e0e0;
+    font-family: var(--term-font-mono);
+    font-size: 12px;
+    padding: 0;
+    &::placeholder { color: #555555; }
+  }
+
+  &__suggestions {
+    position: absolute;
+    top: 100%;
+    left: -1px;
+    right: -1px;
+    background: #161616;
+    border: 1px solid #2a2a2a;
+    border-top: none;
+    z-index: 1000;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+
+  &__suggestion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 5px 10px;
+    border: none;
+    background: transparent;
+    color: #c0c0c0;
+    font-family: var(--term-font-mono);
+    font-size: 12px;
+    cursor: pointer;
+    text-align: left;
+
+    &:hover { background: #1e1e1e; }
+    &-icon { width: 18px; text-align: center; color: #5a9fd4; }
+    &-name { flex: 1; }
+    &-cmd { color: #444444; font-size: 11px; }
+  }
+}

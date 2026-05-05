@@ -1,0 +1,26 @@
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 20px;
+  min-height: 20px;
+  padding: 0 8px;
+  background: #0a0a0a;
+  font-size: 11px;
+  font-weight: 500;
+  user-select: none;
+
+  &__left, &__center, &__right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  &__item {
+    white-space: nowrap;
+    &--ok { color: #33aa55; }
+    &--warn { color: #cc9900; }
+    &--error { color: #cc3333; }
+    &--dim { color: #666666; }
+  }
+}

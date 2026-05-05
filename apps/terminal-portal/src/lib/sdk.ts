@@ -1,0 +1,120 @@
+import { BaseSDKClient, AuthSDK, UsersSDK, AdminSDK, ApprovalQueueSDK, AnomalyFindingsSDK, ConfigSDK, PlaybookSDK, CPTemplateSDK, ChatDraftSDK, DocumentSDK, DocumentFormSDK, CrossCheckSDK, FieldAuditSDK, DocumentDependencySDK, VersionDiffSDK, ESignSDK, SchedulingSDK, DeadlineSDK, CurrencySDK, StateMachineSDK, FeatureFlagSDK, CronRegistrySDK, ReadinessSDK, PolicySDK, EventBusSDK, ObservabilitySDK, OrgSDK, MFASDK, ProfileSDK, PermissionsSDK, ModuleSDK, RateLimitSDK, SecurityHeadersSDK, FieldPermissionsSDK, TempAccessSDK, IPRestrictionsSDK, ModuleHealthSDK, RequestTracesSDK, I18nSDK, LifecycleSDK, VerticalSDK, MarketplaceSDK, SyncSDK, PortfolioSDK, DLQSDK, GDPRSDK, APIKeySDK, AuditChainSDK, CacheSDK, PIISDK, CircuitBreakerSDK, BatchSDK, TrackingSDK, TrackingAnalyticsSDK, WarehouseSDK, BehavioralAnalyticsSDK, IntelligenceSDK, DashboardBuilderSDK, DataLineageSDK, DataCatalogSDK, EnrichmentSDK, CompanyIntegrationAdminSDK, OpenAPISDK, AIObservabilitySDK, ClientErrorSDK, CPDeliveryRulesSDK, CPCorrectionAdminSDK, KernelAISDK, KernelGatewaySDK, DeadlineEnforcementSDK, DeemedAdmissionSDK, LegalNoticeSDK, AuditChainVerifierSDK, DocumentVersionControlSDK, ForensicPackageBuilderSDK, RuntimeExecutorSDK, EntityStateSDK, GraphSDK, DataContractSDK, KnowledgeSDK, ExplainabilitySDK, PolicyEnforcerSDK, SelfOptimizerSDK, IntentDetectorSDK, CsvBulkImportSDK, QueryBuilderSDK, DataAnonymizerSDK, FileConverterSDK, TestDataGeneratorSDK, HealthAggregatorSDK, SessionManagerSDK, EventCaptureSDK, IntegrationOrchestratorSDK, DataExportSDK, WebhookInboundSDK, WarehouseAggregatorSDK, ConfigurationEngineSDK, PermissionEngineSDK, ModuleLifecycleSDK, TemplateEngineSDK, ChatModuleSDK, ApiCatalogSDK } from '../sdk/index';
+
+const TOKEN_KEY = 'certus_token';
+
+const client = new BaseSDKClient({
+  baseUrl: import.meta.env.VITE_SUPABASE_URL,
+  anonKey: import.meta.env.VITE_SUPABASE_ANON_KEY,
+  getToken: () => {
+    try {
+      const stored = localStorage.getItem(TOKEN_KEY);
+      if (!stored) return null;
+      return stored;
+    } catch {
+      return null;
+    }
+  },
+});
+
+export const authSDK = new AuthSDK(client);
+export const usersSDK = new UsersSDK(client);
+export const adminSDK = new AdminSDK(client);
+export const approvalQueueSDK = new ApprovalQueueSDK(client);
+export const anomalyFindingsSDK = new AnomalyFindingsSDK(client);
+export const configSDK = new ConfigSDK(client);
+export const playbookSDK = new PlaybookSDK(client);
+export const cpTemplateSDK = new CPTemplateSDK(client);
+export const chatDraftSDK = new ChatDraftSDK(client);
+export const documentSDK = new DocumentSDK(client);
+export const documentFormSDK = new DocumentFormSDK(client);
+export const crossCheckSDK = new CrossCheckSDK(client);
+export const fieldAuditSDK = new FieldAuditSDK(client);
+export const documentDependencySDK = new DocumentDependencySDK(client);
+export const versionDiffSDK = new VersionDiffSDK(client);
+export const esignSDK = new ESignSDK(client);
+export const schedulingSDK = new SchedulingSDK(client);
+export const deadlineSDK = new DeadlineSDK(client);
+export const currencySDK = new CurrencySDK(client);
+export const stateMachineSDK = new StateMachineSDK(client);
+export const featureFlagSDK = new FeatureFlagSDK(client);
+export const cronRegistrySDK = new CronRegistrySDK(client);
+export const readinessSDK = new ReadinessSDK(client);
+export const policySDK = new PolicySDK(client);
+export const eventBusSDK = new EventBusSDK(client);
+export const observabilitySDK = new ObservabilitySDK(client);
+export const orgSDK = new OrgSDK(client);
+export const mfaSDK = new MFASDK(client);
+export const profileSDK = new ProfileSDK(client);
+export const permissionsSDK = new PermissionsSDK(client);
+export const moduleSDK = new ModuleSDK(client);
+export const rateLimitSDK = new RateLimitSDK(client);
+export const securityHeadersSDK = new SecurityHeadersSDK(client);
+export const fieldPermissionsSDK = new FieldPermissionsSDK(client);
+export const tempAccessSDK = new TempAccessSDK(client);
+export const ipRestrictionsSDK = new IPRestrictionsSDK(client);
+export const moduleHealthSDK = new ModuleHealthSDK(client);
+export const requestTracesSDK = new RequestTracesSDK(client);
+export const i18nSDK = new I18nSDK(client);
+export const lifecycleSDK = new LifecycleSDK(client);
+export const verticalSDK = new VerticalSDK(client);
+export const marketplaceSDK = new MarketplaceSDK(client);
+export const syncSDK = new SyncSDK(client);
+export const portfolioSDK = new PortfolioSDK(client);
+export const dlqSDK = new DLQSDK(client);
+export const gdprSDK = new GDPRSDK(client);
+export const apiKeySDK = new APIKeySDK(client);
+export const auditChainSDK = new AuditChainSDK(client);
+export const cacheSDK = new CacheSDK(client);
+export const piiSDK = new PIISDK(client);
+export const circuitBreakerSDK = new CircuitBreakerSDK(client);
+export const batchSDK = new BatchSDK(client);
+export const trackingSDK = new TrackingSDK(client, 'terminal');
+export const trackingAnalyticsSDK = new TrackingAnalyticsSDK(client);
+export const warehouseSDK = new WarehouseSDK(client);
+export const behavioralSDK = new BehavioralAnalyticsSDK(client);
+export const intelligenceSDK = new IntelligenceSDK(client);
+export const dashboardBuilderSDK = new DashboardBuilderSDK(client);
+export const dataLineageSDK = new DataLineageSDK(client);
+export const dataCatalogSDK = new DataCatalogSDK(client);
+export const enrichmentSDK = new EnrichmentSDK(client);
+export const companyIntegrationAdminSDK = new CompanyIntegrationAdminSDK(client);
+export const openAPISDK = new OpenAPISDK(client);
+export const aiObservabilitySDK = new AIObservabilitySDK(client);
+export const clientErrorSDK = new ClientErrorSDK(client, 'terminal');
+export const cpDeliveryRulesSDK = new CPDeliveryRulesSDK(client);
+export const cpCorrectionAdminSDK = new CPCorrectionAdminSDK(client);
+export const kernelAISDK = new KernelAISDK(client);
+export const kernelGatewaySDK = new KernelGatewaySDK(client);
+export const deadlineEnforcementSDK = new DeadlineEnforcementSDK(client);
+export const deemedAdmissionSDK = new DeemedAdmissionSDK(client);
+export const legalNoticeSDK = new LegalNoticeSDK(client);
+export const auditChainVerifierSDK = new AuditChainVerifierSDK(client);
+export const documentVersionControlSDK = new DocumentVersionControlSDK(client);
+export const forensicPackageBuilderSDK = new ForensicPackageBuilderSDK(client);
+export const runtimeExecutorSDK = new RuntimeExecutorSDK(client);
+export const entityStateSDK = new EntityStateSDK(client);
+export const graphSDK = new GraphSDK(client);
+export const dataContractSDK = new DataContractSDK(client);
+export const knowledgeSDK = new KnowledgeSDK(client);
+export const explainabilitySDK = new ExplainabilitySDK(client);
+export const policyEnforcerSDK = new PolicyEnforcerSDK(client);
+export const selfOptimizerSDK = new SelfOptimizerSDK(client);
+export const intentDetectorSDK = new IntentDetectorSDK(client);
+export const csvBulkImportSDK = new CsvBulkImportSDK(client);
+export const queryBuilderSDK = new QueryBuilderSDK(client);
+export const dataAnonymizerSDK = new DataAnonymizerSDK(client);
+export const fileConverterSDK = new FileConverterSDK(client);
+export const testDataGeneratorSDK = new TestDataGeneratorSDK(client);
+export const healthAggregatorSDK = new HealthAggregatorSDK(client);
+export const sessionManagerSDK = new SessionManagerSDK(client);
+export const eventCaptureSDK = new EventCaptureSDK(client);
+export const integrationOrchestratorSDK = new IntegrationOrchestratorSDK(client);
+export const dataExportSDK = new DataExportSDK(client);
+export const webhookInboundSDK = new WebhookInboundSDK(client);
+export const warehouseAggregatorSDK = new WarehouseAggregatorSDK(client);
+export const configurationEngineSDK = new ConfigurationEngineSDK(client);
+export const permissionEngineSDK = new PermissionEngineSDK(client);
+export const moduleLifecycleSDK = new ModuleLifecycleSDK(client);
+export const templateEngineSDK = new TemplateEngineSDK(client);
+export const chatModuleSDK = new ChatModuleSDK(client);
+export const apiCatalogSDK = new ApiCatalogSDK(client);

@@ -1,0 +1,35 @@
+{
+  "name": "@certus/terminal-portal",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "main": "out/main/main.js",
+  "scripts": {
+    "dev": "vite --port 3001",
+    "dev:electron": "electron-vite dev",
+    "build": "vite build",
+    "build:electron": "electron-vite build",
+    "package": "electron-vite build && electron-builder --mac --config electron-builder.config.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@carbon/icons-react": "^11.77.1",
+    "@carbon/react": "^1.71.0",
+    "@supabase/supabase-js": "^2.45.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.4.11",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^3.1.0",
+    "sass": "^1.80.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}

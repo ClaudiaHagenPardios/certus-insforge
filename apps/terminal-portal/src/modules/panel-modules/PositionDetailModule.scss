@@ -1,0 +1,68 @@
+// src/modules/panel-modules/PositionDetailModule.scss
+.pos-detail {
+  padding: 10px;
+  font-family: var(--term-font-mono);
+  font-size: 12px;
+  color: var(--term-text);
+
+  &--compact { padding: 6px; }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  &__ticker { color: #e8a020; font-weight: 700; font-size: 14px; letter-spacing: 0.05em; }
+  &__ref { color: var(--term-text); font-weight: 600; }
+  &__company { color: var(--term-text-muted); }
+
+  &__scores {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+
+  &__score {
+    font-size: 11px;
+    color: var(--term-text-dim);
+    span { font-weight: 700; }
+  }
+
+  &__heat { font-weight: 700; font-size: 12px; }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px 16px;
+    font-size: 11px;
+
+    &--narrow { grid-template-columns: 1fr; }
+  }
+
+  &__field {
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 0;
+    border-bottom: 1px solid #111111;
+  }
+
+  &__label { color: var(--term-text-dim); }
+  &__value {
+    color: var(--term-text);
+    text-transform: uppercase;
+    &--accent { color: #5a9fd4; font-weight: 600; }
+  }
+
+  &__section { margin-top: 10px; }
+  &__section-title {
+    color: var(--term-text-dim);
+    text-transform: uppercase;
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    margin-bottom: 4px;
+  }
+  &__director { color: var(--term-text-muted); padding: 2px 0; font-size: 11px; }
+}
